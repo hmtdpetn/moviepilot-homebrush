@@ -1,0 +1,170 @@
+{
+  "version": "0.1.7",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 132,
+      "sha256": "9c15a873994f2f79910c097b9aa5148ecd6365d148266967e3d13081c989b565"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 876,
+      "sha256": "7f1dd04a2771557d9855e638f4b6c7d821aa61999bf7588f538ec062f20f9035"
+    },
+    {
+      "path": "defaults.disabled.json",
+      "bytes": 1484,
+      "sha256": "de44ac8614a82904a94a790f9d03c3f6b3c137cf45bfd4a7647d128cd93ef19b"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35150,
+      "sha256": "e57f1c320b8cf8798a7d2ff83a6f9e06a33a03585f6e065fea97f1d86db84052"
+    },
+    {
+      "path": "NOTICE-Vertex-MIT.txt",
+      "bytes": 1090,
+      "sha256": "e9a792a84ab25771d9ecf92f442f619a5758bf7be825c0ec5b122301f71db4ef"
+    },
+    {
+      "path": "package.v3.json",
+      "bytes": 1376,
+      "sha256": "650ef6dded7fb814a9ecf05bb2983aaee48f2849597d6610b1025dd99c07629c"
+    },
+    {
+      "path": "plugins.v3/homebrush/__init__.py",
+      "bytes": 17586,
+      "sha256": "1b1966d1cb869c1d83ede2c55d90fe855a57f18455c6946a356d18402f490562"
+    },
+    {
+      "path": "plugins.v3/homebrush/dolby.py",
+      "bytes": 2260,
+      "sha256": "3df0939f3578fe2855ed7c33118f60db7f4364361189c28fb5694830afd82773"
+    },
+    {
+      "path": "plugins.v3/homebrush/engine.py",
+      "bytes": 35955,
+      "sha256": "b61d0d843765e5e2879e8bb145e7f58335cb2cbad19105b347793cc1b622fe7d"
+    },
+    {
+      "path": "plugins.v3/homebrush/parsers.py",
+      "bytes": 10776,
+      "sha256": "2a3c04eef6ea9cc671f26a7f4118b843cdf7e7e96fb9e0b0c2bb962e6c1bf91c"
+    },
+    {
+      "path": "plugins.v3/homebrush/policy.py",
+      "bytes": 6292,
+      "sha256": "0c46926787daf021be1953eeff246f6a9bc50c70ffd4e66dd36149d4f593c594"
+    },
+    {
+      "path": "plugins.v3/homebrush/qb.py",
+      "bytes": 3375,
+      "sha256": "3f5cb296c6a702e6d1447987c76988a013a52627bcf8ca2e72f20150923ed4cc"
+    },
+    {
+      "path": "plugins.v3/homebrush/traffic.py",
+      "bytes": 15529,
+      "sha256": "1b899d8d103d98afb706bd49cea04c397cb21d465eec3ee11f804953d55051b1"
+    },
+    {
+      "path": "plugins.v3/homebrush/transport.py",
+      "bytes": 11348,
+      "sha256": "a7da0273d5da2b61dde0506b38017065d371c18874247941549476c1928d88d2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7755,
+      "sha256": "87eaad7776714de6e7abb3441bfac4102636088ce877b7727ef5800f4f32668d"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 47,
+      "sha256": "9888a9b8e970e80f85fe308ab8eaee0f72eef90a69a31edb02cf6f91ac19b1d6"
+    },
+    {
+      "path": "tests/fixtures/audiences-halfdown.json",
+      "bytes": 404,
+      "sha256": "9d7fb5b373a2f42ea81e5b10cd403253d2512417b3f92b17fa8532ca7b36cea2"
+    },
+    {
+      "path": "tests/fixtures/audiences.json",
+      "bytes": 467,
+      "sha256": "0310a23a10d582fb661725baa215720d4b7301d574bb21d805428228dd173c67"
+    },
+    {
+      "path": "tests/fixtures/hdhome.json",
+      "bytes": 494,
+      "sha256": "8468271588cd326d54339b7355d29e9cf1f820e01dbccd0f42f25b94c401336c"
+    },
+    {
+      "path": "tests/fixtures/hdsky.json",
+      "bytes": 467,
+      "sha256": "7f6bf0d7ac6dbe3aff0bea9335bf0848a0b8938b786868dc54f89b3e4ee7b677"
+    },
+    {
+      "path": "tests/fixtures/hhclub.json",
+      "bytes": 692,
+      "sha256": "496c5516721c1ac68e891c981e21ec6d064d5d1e21136c50d01e52634482b8ce"
+    },
+    {
+      "path": "tests/test_family.py",
+      "bytes": 29036,
+      "sha256": "9461654ca747364f494008d82e1f7af0efa926c329aaabe8f25ff9699d9eb942"
+    },
+    {
+      "path": "tests/test_feed_continuity.py",
+      "bytes": 11309,
+      "sha256": "25bbc66bd05d202550deeb35228262c2d44310813e17514c829e810853b9092b"
+    },
+    {
+      "path": "tests/test_mp_contracts.py",
+      "bytes": 11318,
+      "sha256": "bd01f325489bf5da226f0a6a9915856850b18f2a3dab8efd18016c21411c2ad2"
+    },
+    {
+      "path": "tests/test_stalled.py",
+      "bytes": 9759,
+      "sha256": "a070f9d600f01b36cc5c1bc899ad6b39a3034e38d07aab3fcf3d411d5e9126f6"
+    },
+    {
+      "path": "tests/test_traffic.py",
+      "bytes": 9190,
+      "sha256": "1f530ee1db4e2cffbfb6262316afed2354f5c447e743811998c4c7125ce80295"
+    },
+    {
+      "path": "tools/validate.py",
+      "bytes": 4743,
+      "sha256": "44dd1c247e8b4754c77c930c5fa3eafbcb1b202b9fc1d3bf0cc7c68af7249a11"
+    },
+    {
+      "path": "upstream/hddolby.py",
+      "bytes": 11768,
+      "sha256": "2d68ad6bd0dcbd863caa057d87fb93e20afa7853adb6317e16032b23acf822fb"
+    },
+    {
+      "path": "upstream/LICENSE-qbittorrent-api.txt",
+      "bytes": 1067,
+      "sha256": "a8d4f107cc325554e59ad6ee918acc04827dc70cb2ec4534a9cb9028a4fea755"
+    },
+    {
+      "path": "upstream/mp-http.py",
+      "bytes": 83148,
+      "sha256": "7a60ef6569ba843b0b041882bddfbd448c624f11a708a33eaa1c9d8272be2b7d"
+    },
+    {
+      "path": "upstream/qbittorrentapi-torrents.py",
+      "bytes": 143658,
+      "sha256": "d168a6d13da80c0d76422566a930ad8be9a1c24dfe740de61e7e496efdbbab90"
+    },
+    {
+      "path": "upstream/README.md",
+      "bytes": 773,
+      "sha256": "b9c841a9ab8b6d13accd9699f9e5662d5f33ab1da694529f206ff6eeab4bb049"
+    }
+  ]
+}

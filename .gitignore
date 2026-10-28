@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+private/
+.env
+*.log
+*.db
+*.sqlite*
+*.dpapi
+*.torrent
+family.json
+feed-control.json

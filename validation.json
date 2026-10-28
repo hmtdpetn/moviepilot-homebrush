@@ -1,0 +1,22 @@
+{
+  "version": "0.1.7",
+  "recorded_utc": "2026-10-28T18:59:44.813422+00:00",
+  "tests_run": 112,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "dependencies": {
+    "lxml": "6.0.2",
+    "requests": "2.32.5",
+    "urllib3": "2.6.3"
+  },
+  "real_network_connections": 0,
+  "real_PT_requests": 0,
+  "real_qB_mutations": 0,
+  "validation_scope": "Offline unit/contract tests with no-socket fixtures and mocked qB/HTTP",
+  "limitations": [
+    "No real-account end-to-end test in this report",
+    "No complete frontend DOM verification"
+  ],
+  "runtime_data_or_credentials_included": false
+}
