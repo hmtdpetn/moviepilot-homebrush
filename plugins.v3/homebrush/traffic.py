@@ -203,7 +203,17 @@ def page(data, now=None):
     stamp = datetime.fromtimestamp(data['last'], TZ).strftime('%m-%d %H:%M:%S')
     down = sum(s['download_speed'] for s in data['sites'])
     up = sum(s['upload_speed'] for s in data['sites'])
-    result = [dict(component='VCard', props=dict(variant='outlined', title='家庭刷流速度'), content=[
+    metrics = [('累计上传', 'total_upload'), ('累计下载', 'total_download'),
+               ('今日上传', 'today_upload'), ('今日下载', 'today_download')]
+    cards = [dict(component='VCol', props=dict(cols=6, md=3), content=[
+        dict(component='VCard', props=dict(variant='tonal'), content=[
+            dict(component='VCardText', text=title),
+            dict(component='VCardText', props={'class': 'text-h5 pt-0'},
+                 text=size(sum(s[field] for s in data['sites'])))])]) for title, field in metrics]
+    result = [dict(component='VCard', props=dict(variant='outlined', title='家庭刷流流量统计'), content=[
+        dict(component='VCardText', content=[dict(component='VRow', content=cards)]),
+        dict(component='VCardText', text='汇总所有受管站点，已关闭站点和已回收任务的已记录流量仍计入累计。今日按北京时间统计，每30秒采样；点击下方“刷新统计”更新。'),
+    ]), dict(component='VCard', props=dict(variant='outlined', title='家庭刷流速度'), content=[
         dict(component='VCardText', text=f'下载 {size(down, True)}  ·  上传 {size(up, True)}  ·  采样 {stamp}（北京时间）'),
         chart(data['samples']),
         dict(component='VCardText', text='仅本插件精确登记任务；每30秒采样，曲线保留24小时、按2分钟均速展示。刷新此页查看最新数据；缺测显示断点。'),

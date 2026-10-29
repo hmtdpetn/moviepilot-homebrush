@@ -21,7 +21,7 @@ class HomeBrush(_PluginBase):
     plugin_name = '家庭刷流'
     plugin_desc = '五站共享空间；免费截止提前暂停；精确任务与独占文件回收。'
     plugin_icon = 'mdi-home-sync-outline'
-    plugin_version = '0.1.7'
+    plugin_version = '0.1.8'
     plugin_author = 'local family integration'
     author_url = 'https://github.com/jxxghp/MoviePilot-Plugins'
     plugin_config_prefix = 'homebrush_'

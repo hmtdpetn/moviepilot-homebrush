@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "files": [
     {
       "path": ".gitattributes",
@@ -13,8 +13,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 876,
-      "sha256": "7f1dd04a2771557d9855e638f4b6c7d821aa61999bf7588f538ec062f20f9035"
+      "bytes": 1115,
+      "sha256": "1371bc470629278b87115f2a588f95adf940763c9cc50fe5114621bd2906f36e"
     },
     {
       "path": "defaults.disabled.json",
@@ -33,13 +33,13 @@
     },
     {
       "path": "package.v3.json",
-      "bytes": 1376,
-      "sha256": "650ef6dded7fb814a9ecf05bb2983aaee48f2849597d6610b1025dd99c07629c"
+      "bytes": 1603,
+      "sha256": "d9193c84d65bbdd9d899e2567269a8615bc2d571cf9a2ed483e9e57217469622"
     },
     {
       "path": "plugins.v3/homebrush/__init__.py",
       "bytes": 17586,
-      "sha256": "1b1966d1cb869c1d83ede2c55d90fe855a57f18455c6946a356d18402f490562"
+      "sha256": "5ef1c9fc25c8cb7db5a25b79a37369e91a4e8cfd5bacfa8acce5ce258ea9b6ce"
     },
     {
       "path": "plugins.v3/homebrush/dolby.py",
@@ -68,8 +68,8 @@
     },
     {
       "path": "plugins.v3/homebrush/traffic.py",
-      "bytes": 15529,
-      "sha256": "1b899d8d103d98afb706bd49cea04c397cb21d465eec3ee11f804953d55051b1"
+      "bytes": 16489,
+      "sha256": "032f0d14a2abd37c3ed52dfcd1eceb62242fba1ad324e1eafb573bf066f48fa6"
     },
     {
       "path": "plugins.v3/homebrush/transport.py",
@@ -78,8 +78,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7755,
-      "sha256": "87eaad7776714de6e7abb3441bfac4102636088ce877b7727ef5800f4f32668d"
+      "bytes": 7988,
+      "sha256": "e1b3da240abe525248414b91f2fbe0deb72dc91768570e4b863aba9db959ab11"
     },
     {
       "path": "requirements-dev.txt",
